@@ -29,11 +29,11 @@ A tombstone with a door carved on it
 
 ### Worshipers
 
-Wathoria's followers include the elderly, gravediggers and morticians. The clergy say that in the afterlife nobody's title counts. Everyone is judged on what they did. Escaping death through undeath is the one thing Wathoria will not tolerate.
+Wathoria's followers include the elderly, gravediggers and morticians. The clergy teach that in the afterlife nobody's title counts. Everyone is judged on what they did. Escaping death through undeath is the one thing Wathoria will not tolerate.
 
-Wathorian temples serve as funeral houses, as places for the grieving to come and talk, and as training halls for undead hunters. Being afraid of death is natural, the priests say. Letting that fear push you toward undeath is not allowed. The clergy sit with the dying, see the dead buried properly, and hunt down anyone who has cheated their end.
+Wathorian temples serve as funeral houses, as places for the grieving to come and talk, and as training halls for undead hunters. Being afraid of death is natural, the priests grant. Letting that fear push you toward undeath is not allowed. The clergy sit with the dying, see the dead buried properly, and hunt down anyone who has cheated their end.
 
-Priests are often called in when the dead start walking, and they go armed with prayer and heavy maces. The lion is the faith's sacred animal, a strong hunter that kills when it has to, and that will itself die in time like everything else.
+Priests are often called in when the dead start walking. They go armed with prayer and heavy maces. The lion is the faith's sacred animal, a strong hunter that kills when it has to, and that will itself die in time like everything else.
 
 ### Tenets of Faith
 
@@ -51,9 +51,9 @@ Those who follow Wathoria swear to live by these principles:
 
 ## History
 
-Wathoria's defining moment came in the [[History/Great Schism War\|Great Schism War]]. While the other gods fought the [[Religion and Deities/Deific Figures/Primordials\|Primordials]], Wathoria saw that the war threatened the cycle of souls and made a deal instead. Wathoria claimed the [[Places/Planes/Transitive Planes/Expanding Refuse of Mortest\|Expanding Refuse of Mortest]] as the realm of the dead and promised to watch over the cycle, making sure the undead and the deathless would reach their proper end in time. That suited the Primordials, who care about natural cycles too. The other gods were cut off from [[Places/Materia\|Materia]], but the arrangement left Wathoria one exception: the god can still act directly within Mortest and at the moment of death. It also sets the limit of the god's reach. Undead who escape Materia to other planes, such as the liches of Hopelorn in Gehenna, are beyond Wathoria, and the maruts of Mechanus who hunt death-cheaters act on their own.
+Wathoria's defining moment came in the [[History/Great Schism War\|Great Schism War]]. While the other gods fought the [[Religion and Deities/Deific Figures/Primordials\|Primordials]], Wathoria saw that the war threatened the cycle of souls and made a deal instead. Wathoria claimed the [[Places/Planes/Transitive Planes/Expanding Refuse of Mortest\|Expanding Refuse of Mortest]] as the realm of the dead and promised to watch over the cycle, making sure the undead and the deathless would reach their proper end in time. That suited the Primordials, who care about natural cycles too. The other gods were cut off from [[Places/Materia\|Materia]], but the arrangement left Wathoria one exception: the god can still act directly within Mortest and at the moment of death. It also sets the limit of the god's reach. Undead who escape Materia to other planes, such as the liches of Hopelorn in Gehenna, are beyond Wathoria. The maruts of Mechanus who hunt death-cheaters act on their own.
 
-Death doesn't change from age to age, and neither has Wathoria's worship. In the [[History/Ages/Age of Incursion\|Age of Incursion]], when people were dying in great numbers, many turned to necromancy to save themselves, and Wathorian hunters went after every one of them. Because of the pact, Wathorian teaching carries real weight on anything to do with death.
+Death doesn't change from age to age. Neither has Wathoria's worship. In the [[History/Ages/Age of Incursion\|Age of Incursion]], when people were dying in great numbers, many turned to necromancy to save themselves, and Wathorian hunters went after every one of them. Because of the pact, Wathorian teaching carries real weight on anything to do with death.
 
 The [[Species and Cultures/Cultures/Algar\|Algar]] of the [[Places/Realms/Alora/Nations/Empire of Nox\|Empire of Nox]] give Wathoria first place in their devotion, and no Algar body is left unburied.
 
@@ -71,7 +71,7 @@ Held on the 1st of Wathriam, the first day of summer, when life is at its height
 
 It is a solemn day with no celebrating. Priests lead quiet meditations on dying and help people look honestly at what they've done lately. Many write letters to their dead and burn them, so the smoke can carry the words over. Some towns hold vigils in the graveyard, where undead hunters tell stories of what they've put down.
 
-At the end of the day each person says out loud that they too will die.
+At the end of the day each person declares out loud that they too will die.
 
 ## Home Plane
 

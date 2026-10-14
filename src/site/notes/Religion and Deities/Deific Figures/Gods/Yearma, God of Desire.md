@@ -6,7 +6,7 @@
 
 ## Overview
 
-Yearma (YER-mah), Sage of Cravings, tells the faithful to want things and go after them. Pleasure, love, a dream someone else called foolish: if you want it and it hurts nobody, Yearma says take it. Plenty of people find the faith indecent. What they tend to miss is the one line Yearma never lets anyone cross. Whatever you want from another person, they have to want it too.
+Yearma (YER-mah), Sage of Cravings, tells the faithful to want things and go after them. Pleasure, love, a dream someone else called foolish: if you want it and it hurts nobody, Yearma tells you to take it. Plenty of people find the faith indecent. What they tend to miss is the one line Yearma never lets anyone cross. Whatever you want from another person, they have to want it too.
 
 The god draws people who have spent their lives being told no. Many of them came from stricter faiths and found that holding everything in made them miserable. Yearma's teaching is short. What you want for yourself is nobody else's business. What you want with someone else is sacred as long as they say yes. Living your whole life by other people's rules is just dying slowly.
 
@@ -31,9 +31,9 @@ A Glowing hand reaching out to something out of sight
 
 Yearma's followers include lovers their families would never approve of, people whose wants their own culture calls taboo, and anyone who has been told that who they are is unacceptable. The clergy call shame a leash other people use to lead you around.
 
-A Yearman temple is a refuge. People come to work out what they actually want, and the priests help them sort the wants that are theirs alone from the ones that would trample someone else. Much of the clergy's work is with people raised in harsh faiths, unlearning the guilt they were taught. Priests also teach plain things that turn out to be hard: how to say what you need, how to ask, and how to hear no.
+A Yearman temple is a refuge. People come to work out what they actually want. The priests help them sort the wants that are theirs alone from the ones that would trample someone else. Much of the clergy's work is with people raised in harsh faiths, unlearning the guilt they were taught. Priests also teach plain things that turn out to be hard: how to say what you need, how to ask, and how to hear no.
 
-The panther is Yearma's sacred animal. It goes where it likes and hunts when it's hungry without apologizing to anyone, and it keeps to its own territory and only approaches another panther that wants it to.
+The panther is Yearma's sacred animal. It goes where it likes and hunts when it's hungry without apologizing to anyone. It also keeps to its own territory, and only approaches another panther that wants it to.
 
 ### Tenets of Faith
 
@@ -49,7 +49,7 @@ Those who follow Yearma swear to live by these principles:
 
 ## History
 
-Yearma was worshiped before the [[History/Great Schism War\|Great Schism War]], and the faith has spent much of its history in hiding. Wherever a ruler or a church clamped down, Yearma's worship went underground and carried on. In the [[History/Ages/Age of Enlightenment\|Age of Enlightenment]] some regions grew more tolerant, as thinkers began questioning old restrictions and found the faith agreed with them.
+Yearma's faith is older than the [[History/Great Schism War\|Great Schism War]] and has spent much of its history in hiding. Wherever a ruler or a church clamped down, Yearma's worship went underground and carried on. In the [[History/Ages/Age of Enlightenment\|Age of Enlightenment]] some regions grew more tolerant, as thinkers began questioning old restrictions and found the faith agreed with them.
 
 The bitterest quarrel is with the followers of [[Religion and Deities/Deific Figures/Gods/Selcontri, God of Restraint\|Selcontri, God of Restraint]]. A steady stream of Selcontrians has crossed over to Yearma over the years, saying that giving up every desire brought them misery where they had been promised peace. Selcontrians call Yearma's faithful reckless, and Yearmans call Selcontrians cruel to themselves. Neither side has given an inch.
 
@@ -61,7 +61,7 @@ The [[Species and Cultures/Cultures/Casta\|Casta]] honor Yearma for the convicti
 
 **Allies:** [[Religion and Deities/Deific Figures/Gods/Meregoma, God of the Ego\|Meregoma, God of the Ego]] agrees that knowing yourself and living as yourself is holy. [[Religion and Deities/Deific Figures/Gods/Riavexect, God of Want\|Riavexect, God of Want]] also honors wanting. Riavexect's faithful want things and Yearma's want experiences, and both think the wanting is sacred.
 
-**Rivals:** [[Religion and Deities/Deific Figures/Gods/Selcontri, God of Restraint\|Selcontri, God of Restraint]] teaches giving up every desire you don't need, and many Yearmans are former Selcontrians who tried it and were miserable. [[Religion and Deities/Deific Figures/Gods/Dilliminner, God of Caution\|Dilliminner, God of Caution]] tells people to hold off until they are ready, where Yearma says go after what you want now and stop putting it off.
+**Rivals:** [[Religion and Deities/Deific Figures/Gods/Selcontri, God of Restraint\|Selcontri, God of Restraint]] teaches giving up every desire you don't need. Many Yearmans are former Selcontrians who tried it and were miserable. [[Religion and Deities/Deific Figures/Gods/Dilliminner, God of Caution\|Dilliminner, God of Caution]] tells people to hold off until they are ready, where Yearma tells them to go after what they want now and stop putting it off.
 
 ## Holy Days and Festivals
 

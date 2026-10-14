@@ -8,7 +8,7 @@
 
 Arloya (ar-LOY-ah), General of the Faithful, is the god of knights and retainers who trust that loyal service will be rewarded. Soldiers going to war for their country pray to Arloya for that reward. Many assume Arloya is simply a kind god. The faith itself is stricter than that. Arloya asks you to decide for yourself what is right, and only then give your loyalty. Devotion you never chose doesn't count. [^1]
 
-Arloya is respected by good and wicked alike, because the god doesn't judge the cause, only how truly you've given yourself to it. A follower who serves without believing has nothing to offer. The best servant is the one who chose carefully and then never wavered.
+Arloya is respected by good and wicked alike, because the god doesn't judge the cause, only how truly you've given yourself to it. A follower who serves without believing has nothing to offer. To the clergy, the best servant is the one who chose carefully and then never wavered.
 
 ## Worship and Clergy
 
@@ -29,7 +29,7 @@ A Golden Sword with a Sun Shining Above
 
 ### Worshipers
 
-Arloya's followers include paladins, knights and retainers, and anyone looking for something worth serving. The clergy teach that devotion is a choice you make on purpose. First you work out for yourself what's right. Then you commit fully, and you stay committed unless the cause proves itself unworthy.
+Arloya's followers include paladins, knights and retainers, and anyone looking for something worth serving. The clergy teach that devotion is a choice you make on purpose. First you work out for yourself what's right. Then you commit fully and stay committed, unless the cause proves itself unworthy.
 
 Arloya's temples take in anyone sincere, whatever they've sworn to, including people serving dark causes. That troubles some other faiths. The clergy's answer is that a god who told people what to be loyal to would end up with followers who didn't mean it.
 
@@ -59,7 +59,7 @@ Arloya's worship is strongest in [[Places/Realms/Alora/Regions/The Azure Expanse
 
 **Allies:** Arloya is one of the three gods of [[Places/Realms/Alora/Nations/The Rayhostian Theocracy\|The Rayhostian Theocracy]], with [[Religion and Deities/Deific Figures/Gods/Coptimaine, God of Belief\|Coptimaine, God of Belief]] and [[Religion and Deities/Deific Figures/Gods/Mendura, God of Courage\|Mendura, God of Courage]]. [[Religion and Deities/Deific Figures/Gods/Wathoria, God of Equity\|Wathoria, God of Equity]] is a friend to the faith, since loyal service in life is weighed when the soul is judged. [[Religion and Deities/Deific Figures/Gods/Meregoma, God of the Ego\|Meregoma, God of the Ego]] shares Arloya's belief that once you've chosen your path you hold to it.
 
-**Rivals:** [[Religion and Deities/Deific Figures/Gods/Millary, God of Jealousy\|Millary, God of Jealousy]] teaches tearing down whoever is above you, and Arloya teaches serving them and lifting them up.
+**Rivals:** [[Religion and Deities/Deific Figures/Gods/Millary, God of Jealousy\|Millary, God of Jealousy]] teaches tearing down whoever is above you. Arloya teaches serving them and lifting them up.
 
 ## Holy Days and Festivals
 

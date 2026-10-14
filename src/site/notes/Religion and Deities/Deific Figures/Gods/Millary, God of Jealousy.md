@@ -49,19 +49,19 @@ Those who follow Millary swear to live by these principles:
 
 ## History
 
-Millary was worshiped before the [[History/Great Schism War\|Great Schism War]], and the faith has always done best when the gap between rich and poor is widest. It boomed in the [[History/Ages/Age of Expansion\|Age of Expansion]], when the empires piled wealth into a few hands. Millary's temples became meeting places for thieves' guilds and social climbers, and the clergy told them the rich had simply taken what they wanted and they could do the same.
+Millary has been worshiped since before the [[History/Great Schism War\|Great Schism War]], always doing best when the gap between rich and poor is widest. It boomed in the [[History/Ages/Age of Expansion\|Age of Expansion]], when the empires piled wealth into a few hands. Millary's temples became meeting places for thieves' guilds and social climbers. The clergy told them that the rich had simply taken what they wanted and that they could do the same.
 
-The [[History/Ages/Age of Incursion\|Age of Incursion]] gave the faith new grievances. The disasters hit some towns harder than others, and those who lost everything envied those who didn't. The clergy told them the lucky were fair game.
+The [[History/Ages/Age of Incursion\|Age of Incursion]] gave the faith new grievances. The disasters hit some towns harder than others. Those who lost everything envied those who didn't. The clergy told them the lucky were fair game.
 
 Today the faith lives wherever some people have much more than others: among lesser nobles watching the great houses, and in poor quarters where thieves see a merchant's purse as belonging to whoever can take it.
 
-Among the [[Species and Cultures/Cultures/Casta\|Casta]] of southern [[Places/Realms/Alora/Nations/Republic of Korthak\|Korthak]], Millary is honored for the ambition that drives a familia to outdo its rivals, and a Casta feast is a contest as much as a celebration.
+Among the [[Species and Cultures/Cultures/Casta\|Casta]] of southern [[Places/Realms/Alora/Nations/Republic of Korthak\|Korthak]], Millary is honored for the ambition that drives a familia to outdo its rivals. A Casta feast is a contest as much as a celebration.
 
 ## Related Entities
 
 **Allies:** [[Religion and Deities/Deific Figures/Gods/Riavexect, God of Want\|Riavexect, God of Want]] also loves getting things. Riavexect's faithful collect and Millary's take out of envy, but both honor the urge to have more.
 
-**Rivals:** [[Religion and Deities/Deific Figures/Gods/Coptimaine, God of Belief\|Coptimaine, God of Belief]] brings hope to the same people Millary feeds with envy. [[Religion and Deities/Deific Figures/Gods/Arloya, God of Devotion\|Arloya, God of Devotion]] teaches serving others and building them up, and Millary teaches tearing down whoever is above you. [[Religion and Deities/Deific Figures/Gods/Maltrunity, God of Benevolence\|Maltrunity, God of Benevolence]] gives away what Millary would take and keep.
+**Rivals:** [[Religion and Deities/Deific Figures/Gods/Coptimaine, God of Belief\|Coptimaine, God of Belief]] brings hope to the same people Millary feeds with envy. [[Religion and Deities/Deific Figures/Gods/Arloya, God of Devotion\|Arloya, God of Devotion]] teaches serving others and building them up. Millary teaches tearing down whoever is above you. [[Religion and Deities/Deific Figures/Gods/Maltrunity, God of Benevolence\|Maltrunity, God of Benevolence]] gives away what Millary would take and keep.
 
 ## Holy Days and Festivals
 
@@ -71,7 +71,7 @@ Held on the 28th of Millia, the last day of the year, on the eve of winter, when
 
 The faithful make careful lists of what they own and where they stand. They compare themselves with those above, as people to copy or undermine, and with those below, as proof of how far they've come. Priests help each follower pick someone specific to envy, a rival within reach, and point out who might be coming for their own place.
 
-In the evening come the Display Walks, when followers parade their best things through the streets to make the poorer folk jealous. In some towns there are open auctions of stolen goods, and the cleverest thieves are cheered.
+In the evening come the Display Walks, when followers parade their best things through the streets to make the poorer folk jealous. Some towns hold open auctions of stolen goods, where the cleverest thieves are cheered.
 
 ## Home Plane
 

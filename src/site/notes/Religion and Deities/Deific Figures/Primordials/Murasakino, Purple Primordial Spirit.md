@@ -6,9 +6,9 @@
 
 ## Overview
 
-Murasakino (MOO-rah-sah-KEE-no), Lord of Dusk and Dawn, is said to have watched [[Places/Materia\|Materia]] being made, there at the moment shapeless possibility became a world. Murasakino is the spirit of what lies just past the edge of what we know: the deep places under the ground, the moment day tips into night or night into morning, and the first step from the ordinary into the magical. Murasakino also gave mortals the greatest gift they ever received, magic itself, handed over thousands of years ago once the spirit judged them ready to hold a power that can remake the world. That choice changed everything that came after, and it shows that Murasakino cares more about what mortals might become than about keeping things as they are.
+Murasakino (MOO-rah-sah-KEE-no), Lord of Dusk and Dawn, is believed to have watched [[Places/Materia\|Materia]] being made, there at the moment shapeless possibility became a world. Murasakino is the spirit of what lies just past the edge of what we know: the deep places under the ground, the moment day tips into night or night into morning, and the first step from the ordinary into the magical. Murasakino also gave mortals the greatest gift they ever received, magic itself, handed over in the [[History/Ages/Age of Regrowth\|Age of Regrowth]] once the spirit judged them ready to hold a power that can remake the world. That choice changed everything after it. It also shows that Murasakino cares more about what mortals might become than about keeping things as they are.
 
-Dusk and dawn belong to Murasakino, and so do cave mouths, where the world above gives way to the dark below, and the instant a spell turns a thought into something real. The [[Species and Cultures/Races/Trox\|Trox]] are especially devoted to Murasakino, since their people came up out of the caves into the world above, crossing over into the unknown in the moment that made them who they are. Murasakino's faithful hold that the unknown is to be gone into and not feared, and that magic is the proof that the world can be changed by anyone wise enough to try.
+Dusk and dawn belong to Murasakino. So do cave mouths, where the world above gives way to the dark below, and the instant a spell turns a thought into something real. The [[Species and Cultures/Races/Trox\|Trox]] are especially devoted to Murasakino, since their people came up out of the caves into the world above, crossing over into the unknown in the moment that made them who they are. Murasakino's faithful hold that the unknown is to be gone into and not feared, and that magic is the proof that the world can be changed by anyone wise enough to try.
 
 ## Worship and Clergy
 
@@ -29,11 +29,11 @@ A circle divided by a horizontal line, purple above and brown below, representin
 
 Murasakino's faithful are mages, who know where their power came from, and the [[Species and Cultures/Races/Trox\|Trox]], who honor the spirit tied to their people's climb out of the deep. Their holy places are cave mouths, high points where the land meets the sky, and spots where magic runs strong. The clergy have no comfort for people who are afraid of the unknown. They teach that what you don't know is where everything worth finding is, and that people who never step past the edge of the familiar slowly wither.
 
-The raven is Murasakino's bird. It's at home by day and by night, and clever enough to get by anywhere. Ravens are about at dusk and dawn, when Murasakino is strongest, and people say they are the spirit's eyes, watching to see whether mortals still deserve the magic they were given.
+The raven is Murasakino's bird. It's at home by day and by night, and clever enough to get by anywhere. Ravens are about at dusk and dawn, when Murasakino is strongest. Many take them for the spirit's eyes, watching to see whether mortals still deserve the magic they were given.
 
-Priests hold their rites at dusk, dawn, the equinoxes and the solstices. They teach magic to anyone with a gift for it, and count that teaching as a holy duty, since magic is Murasakino's own legacy to mortals. To them every spell is a small echo of the spirit's power, a way of keeping in touch with the gift. They keep long records of every new spell and technique, each one a sign that mortals are still proving themselves worthy. Magic, the clergy say, was given as a test of whether mortals could be trusted with it, and Murasakino is still watching.
+Priests hold their rites at dusk, dawn, the equinoxes and the solstices. They teach magic to anyone with a gift for it. They count that teaching a holy duty, since magic is Murasakino's own legacy to mortals. To them every spell is a small echo of the spirit's power, a way of keeping in touch with the gift. They keep long records of every new spell and technique, each one a sign that mortals are still proving themselves worthy. Magic, the clergy teach, was given as a test of whether mortals could be trusted with it. Murasakino, they add, is still watching.
 
-The [[Species and Cultures/Cultures/Dulandi\|Dulandi]] of [[Places/Realms/Alora/Nations/Imnas\|Imnas]] honor Murasakino above all the Primordials, holding magic as the birthright the spirit gave them and the leylines as that gift flowing through the land. The [[Species and Cultures/Cultures/Valekai\|Valekai]] honor Murasakino in every tunnel they cut, and before a clan digs into new rock its elders make offerings and ask leave.
+The [[Species and Cultures/Cultures/Dulandi\|Dulandi]] of [[Places/Realms/Alora/Nations/Imnas\|Imnas]] honor Murasakino above all the Primordials, holding magic as the birthright the spirit gave them and the leylines as that gift flowing through the land. The [[Species and Cultures/Cultures/Valekai\|Valekai]] honor Murasakino in every tunnel they cut. Before a clan digs into new rock, its elders make offerings and ask leave.
 
 ### Tenets of Faith
 
@@ -57,11 +57,11 @@ The Purple keep to the world's hidden structure: down in deep caves where the su
 
 ### Ways and Practices
 
-They are half scholars, and the gap between a Purple elder and a working wizard gets thin. Murasakino grants magic itself, and madness with it, and the circle treats magic as a test: the Lord of Dusk and Dawn's standing question of whether mortals still deserve the gift. They answer by discovering things. A new spell, a charted cave, a solved mystery, each one is an offering, and rank in the circle comes from what you have found, not from how long you have lasted.
+They are half scholars. The gap between a Purple elder and a working wizard gets thin. Murasakino grants magic itself, and madness with it. The circle treats magic as a test: the Lord of Dusk and Dawn's standing question of whether mortals still deserve the gift. They answer by discovering things. A new spell, a charted cave, a solved mystery: each one is an offering. Rank in the circle comes from what you have found, not from how long you have lasted.
 
 ### Standing
 
-Almost everyone mistrusts them, and the ambitious seek them out, because a mage who wants to learn what no temple will teach has to go looking for the Purple Druids eventually. The raven is their companion and their watcher, at home in daylight and dark alike, which is what a Purple druid has to become.
+Almost everyone mistrusts them. The ambitious seek them out anyway, because a mage who wants to learn what no temple will teach has to go looking for the Purple Druids eventually. The raven is their companion and their watcher, at home in daylight and dark alike, which is what a Purple druid has to become.
 
 ## Holy Days and Festivals
 
@@ -73,7 +73,7 @@ Twice on the autumn equinox, the 7th of Malbia, once at dawn and once at dusk, M
 
 The hours between are for going somewhere new. People explore caves, walk out to a horizon they've never reached, and work at magical research.
 
-**Dusk:** The faithful come back to watch the light go. At night you can't see what's ahead of you, and that's the lesson of the evening ritual. The day ends in the dark, with everyone admitting they don't know what comes next and going forward anyway.
+**Dusk:** The faithful come back to watch the light go. At night you can't see what's ahead of you. That is the lesson of the evening ritual. The day ends in the dark, with everyone admitting they don't know what comes next and going forward anyway.
 
 ## Areas of Concern
 

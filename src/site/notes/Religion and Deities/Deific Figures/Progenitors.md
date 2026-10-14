@@ -2,9 +2,9 @@
 {"dg-publish":true,"permalink":"/religion-and-deities/deific-figures/progenitors/","dg-note-properties":{}}
 ---
 
-The Progenitors are some of the oldest beings in the multiverse, defined by their strong beliefs. There are fourteen of them. Seven are tied to the upper planes and seven to the lower planes, and each holds the strongest domain on its plane. They share their seven colors with the [[Religion and Deities/Deific Figures/Primordials\|Primordials]].
+The Progenitors are some of the oldest beings in the multiverse, defined by their strong beliefs. There are fourteen of them. Seven are tied to the upper planes and seven to the lower, each holding the strongest domain on its plane. They share their seven colors with the [[Religion and Deities/Deific Figures/Primordials\|Primordials]].
 
-The archive calls the upper Progenitors "Angels" and the lower ones "Demons". These are the archive's own terms for which side of the planes a Progenitor belongs to. They do not mean a Progenitor is a celestial or fiend of any particular kind, and a "Progenitor Demon" may rule a plane of devils or yugoloths.
+We call the upper Progenitors "Angels" and the lower ones "Demons". The terms are our own, marking which side of the planes a Progenitor belongs to. They do not mean a Progenitor is a celestial or fiend of any particular kind. A "Progenitor Demon" may rule a plane of devils or yugoloths.
 
 ## List of Progenitor Demons
 

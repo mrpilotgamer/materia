@@ -6,11 +6,11 @@
 
 ## Overview
 
-Riavexect (REE-ahv-ex-ekt), Lord of all Things Owned, says that collecting is a reason to live. Every follower has to collect something, whether gems, materials, coin or knowledge, and the gathering and keeping are holy in themselves. Wanting a thing is a way of honoring what it's worth, and getting it is a duty done. What you gather is yours, though in the end everything owned belongs to Riavexect.
+Riavexect (REE-ahv-ex-ekt), Lord of all Things Owned, says that collecting is a reason to live. Every follower has to collect something, whether gems, materials, coin or knowledge. The gathering and the keeping are holy in themselves. Wanting a thing is a way of honoring what it's worth, and getting it is a duty done. What you gather is yours, though in the end everything owned belongs to Riavexect.
 
 Riavexect is the patron of [[Places/Realms/Alora/Regions/The Crimson Lands\|The Crimson Lands]], believed to be where dragons were born, and the god of the dragon's urge to hoard.
 
-There is a second rule, and dragons have never much liked it. Nobody can collect everything, and anyone who tries ends up owning nothing worth having. So each of the faithful picks a specialty, living or not, solid or ethereal, things or ideas, and pursues that one collection single-mindedly. A pile of everything is just clutter. A collection chosen and cared for is a treasure.
+There is a second rule, and dragons have never much liked it. Nobody can collect everything. Anyone who tries ends up owning nothing worth having. So each of the faithful picks a specialty, living or not, solid or ethereal, things or ideas, and pursues that one collection single-mindedly. A pile of everything is just clutter. A collection chosen and cared for is a treasure.
 
 ## Worship and Clergy
 
@@ -33,11 +33,11 @@ A Dragon head, looking down upon a hoard of gems, gold, iron, books, and other a
 
 Riavexian temples draw dragons, who see their hoarding as a holy calling, scholars, who count their libraries as worship, and merchants, who build trading houses by buying smart and get the faith's blessing for it.
 
-Other faiths call it greed. The clergy call it devotion. What you gather serves you and the god at once, and the clergy insist on specializing, since trying to collect everything means collecting nothing of value. Riavexians also don't share. What you gathered is yours, because you did the gathering, and helping someone else build their collection isn't your job.
+Other faiths call it greed. The clergy call it devotion. What you gather serves you and the god at once. The clergy insist on specializing, since trying to collect everything means collecting nothing of value. Riavexians also don't share. What you gathered is yours, because you did the gathering, and helping someone else build their collection isn't your job.
 
 Riavexian temples are vaults, archives and treasure houses where the faithful keep their collections. Each temple drifts toward whatever its congregation collects, one toward rare stones, another toward old books or magic items, and over the generations each becomes the place to go for expertise in its subject.
 
-Priests are archivists, appraisers and buyers. They teach how to spot a worthy addition, how to keep what you have from spoiling, and how to stop thieves. Much of their advice is about choosing a specialty, and they warn anyone who can't settle on one that they'll waste their lives. The fox is the faith's sacred animal because it remembers exactly where it buried every treasure, and priests hold it up to novices as the model for memory and order.
+Priests are archivists, appraisers and buyers. They teach how to spot a worthy addition, how to keep what you have from spoiling, and how to stop thieves. Much of their advice is about choosing a specialty. They warn anyone who can't settle on one that they'll waste their lives. The fox is the faith's sacred animal because it remembers exactly where it buried every treasure, and priests hold it up to novices as the model for memory and order.
 
 ### Tenets of Faith
 
@@ -63,13 +63,13 @@ The [[History/Ages/Age of Expansion\|Age of Expansion]] was the faith's golden a
 
 **Allies:** [[Religion and Deities/Deific Figures/Gods/Millary, God of Jealousy\|Millary, God of Jealousy]] also wants what others have, though Millary's faithful want it out of envy and Riavexect's for the joy of having it. [[Religion and Deities/Deific Figures/Gods/Malbing, God of Consumption\|Malbing, God of Consumption]] shares Riavexect's reverence for appetite. [[Religion and Deities/Deific Figures/Gods/Yearma, God of Desire\|Yearma, God of Desire]] honors wanting too. Yearma's faithful chase experiences and Riavexect's chase possessions.
 
-**Rivals:** [[Religion and Deities/Deific Figures/Gods/Maltrunity, God of Benevolence\|Maltrunity, God of Benevolence]] says spare possessions should go to the needy, which Riavexian priests call theft. [[Religion and Deities/Deific Figures/Gods/Wathoria, God of Equity\|Wathoria, God of Equity]] is a harder problem. Wathoria teaches that every soul is judged equal and no hoard follows its owner past death, which makes the whole point of collecting look shaky. [[Religion and Deities/Deific Figures/Gods/Arlaxena, God of Leisure\|Arlaxena, God of Leisure]] preaches rest, and Riavexians see that as time wasted that should have been spent gathering.
+**Rivals:** [[Religion and Deities/Deific Figures/Gods/Maltrunity, God of Benevolence\|Maltrunity, God of Benevolence]] teaches that spare possessions should go to the needy, which Riavexian priests call theft. [[Religion and Deities/Deific Figures/Gods/Wathoria, God of Equity\|Wathoria, God of Equity]] is a harder problem. Wathoria teaches that every soul is judged equal and no hoard follows its owner past death, which makes the whole point of collecting look shaky. [[Religion and Deities/Deific Figures/Gods/Arlaxena, God of Leisure\|Arlaxena, God of Leisure]] preaches rest, and Riavexians see that as time wasted that should have been spent gathering.
 
 ## Holy Days and Festivals
 
 ### Day of Archival
 
-Held on the 28th of Riaviam, as the first harvests of late summer come in, the Day of Archival is for taking stock. The faithful go through their collections, sort and study them, remind themselves of everything they own, and work out what they're still missing. A collection you haven't organized is only a heap, and a true follower knows theirs by heart.
+Held on the 28th of Riaviam, as the first harvests of late summer come in, the Day of Archival is for taking stock. The faithful go through their collections, sort and study them, remind themselves of everything they own, and work out what they're still missing. A collection you haven't organized is only a heap. A true follower knows theirs by heart.
 
 Scholars catalogue their libraries, merchants check their warehouses, dragons count their gold, and collectors go over every piece. Priests make the rounds, offering ways to sort and preserve whatever each person collects.
 

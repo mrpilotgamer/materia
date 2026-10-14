@@ -4,19 +4,19 @@
 
 *3100 PC - 4200 PC*
 
-Inevitably, Civilization rises, and sapient races begin to advance beyond their small groupings. The age of enlightenment is defined as the time across realms, when many civilizations began advancing, both technologically, and magically. 
+Inevitably, civilization rises. The Age of Enlightenment is defined as the time across the realms when sapient races began to advance beyond their small groupings and many civilizations grew, both technologically and magically.
 
 ## Technology
 
-During this Age, realms across [[Places/Materia\|Materia]] made vast advancement in their technology. Advancement in metallurgy allowed craftsmen to flourish, creating bronze, iron, and steel weapons. Advancement in agriculture allowed small villages to grow into large Cities. These cities, over time, grow and create the first kingdoms
+During this Age, realms across [[Places/Materia\|Materia]] made vast advances in their technology. Better metallurgy let craftsmen flourish, creating bronze, iron, and steel weapons, while better agriculture let small villages grow into large cities. Over time, those cities grew into the first kingdoms.
 
 ## Magic
 
-Many magical advancements were made as well. During this Age, many of the [[Artifacts\|Artifacts]] that are heard of, and still in existence to this day, were made. Before, magic was mysterious, and while spheres were known to an extent, it was during this Age that many of them were defined, explored, and explained.
+Many magical advancements were made as well. Many of the [[Artifacts\|Artifacts]] heard of today, and still in existence, were made during this Age. Before it, magic was a mystery. The spheres were known to an extent, but it was in this Age that many of them were defined, explored, and explained.
 
 ## Known Events
 
-The archive has no dates for these.
+None of these has a known date.
 
 - Scholars of [[Places/Realms/Alora/Regions/The Azure Expanse\|The Azure Expanse]] name and define the spheres of magic, and the count reaches twenty-three.
 - Dragon rule spreads across both continents of [[Places/Realms/Alora/Regions/The Crimson Lands\|The Crimson Lands]].

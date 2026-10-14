@@ -6,9 +6,9 @@
 
 ## Overview
 
-Alfugel (AL-fuh-gel), The Embodiment of Rage, is a demanding god. The faithful are expected to turn their backs on what polite society wants and to show their anger when they feel it. Swallowing anger you had no need to swallow earns Alfugel's contempt. To Alfugel, holding your feelings in is weakness, and it's lying to yourself.
+Alfugel (AL-fuh-gel), The Embodiment of Rage, is a demanding god. The faithful are expected to turn their backs on what polite society wants and to show their anger when they feel it. Swallowing anger you had no need to swallow earns Alfugel's contempt. To Alfugel, holding your feelings in is weakness, a lie told to yourself.
 
-Warriors worship Alfugel widely. The god is shown in the form of a [[Species and Cultures/Races/Trox\|Trox]], and Trox communities everywhere honor them. Some say Alfugel watches every battle, looking for the fighters who hold nothing back, and that those are the ones who receive the god's gifts.
+Warriors worship Alfugel widely. The god is shown in the form of a [[Species and Cultures/Races/Trox\|Trox]], and Trox communities everywhere honor them. Alfugel's warriors believe the god watches every battle, looking for the fighters who hold nothing back, and that only those receive Alfugel's gifts.
 
 ## Worship and Clergy
 
@@ -49,7 +49,7 @@ Those who follow Alfugel swear to live by these principles:
 
 ## History
 
-Alfugel was worshiped before the [[History/Great Schism War\|Great Schism War]], and the faith has barely changed since. It grew in the [[History/Ages/Age of Expansion\|Age of Expansion]], when kingdoms were spreading by the sword.
+Alfugel was worshiped before the [[History/Great Schism War\|Great Schism War]]. As far as our records reach, the faith has barely changed since. It grew in the [[History/Ages/Age of Expansion\|Age of Expansion]], when kingdoms were spreading by the sword.
 
 The [[History/Ages/Age of Incursion\|Age of Incursion]] destroyed many of Alfugel's temples, which scholars have always found fitting, given how little restraint Alfugel's faithful had shown the land.
 
@@ -59,17 +59,17 @@ Alfugel is strongest among warrior peoples, above all in [[Places/Realms/Alora/R
 
 **Allies:** [[Religion and Deities/Deific Figures/Gods/Mendura, God of Courage\|Mendura, God of Courage]] is an uneasy ally. Both faiths value courage in battle, but Mendura holds the line and Alfugel charges it. [[Religion and Deities/Deific Figures/Gods/Malbing, God of Consumption\|Malbing, God of Consumption]] agrees that hunger and rage are natural and nothing to be ashamed of.
 
-**Rivals:** [[Religion and Deities/Deific Figures/Gods/Selcontri, God of Restraint\|Selcontri, God of Restraint]] teaches that restraint and patience are virtues, which is everything Alfugel rejects. The two faiths argue constantly, and sometimes it comes to blows. [[Religion and Deities/Deific Figures/Gods/Dilliminner, God of Caution\|Dilliminner, God of Caution]] teaches careful planning, and Alfugel's faithful see that caution as fear wearing a sensible face.
+**Rivals:** [[Religion and Deities/Deific Figures/Gods/Selcontri, God of Restraint\|Selcontri, God of Restraint]] teaches that restraint and patience are virtues, everything Alfugel rejects. The two faiths argue constantly. Sometimes it comes to blows. [[Religion and Deities/Deific Figures/Gods/Dilliminner, God of Caution\|Dilliminner, God of Caution]] teaches careful planning, and Alfugel's faithful see that caution as fear wearing a sensible face.
 
 ## Holy Days and Festivals
 
 ### Day of Release
 
-Held on the 14th of **Alfula**, the fifth month, named in Alfugel's honor, the Day of Release is for saying what's been eating at you. Tradition says you tell anyone who has wronged or frustrated you exactly what they did, and hold nothing back.
+Held on the 14th of **Alfula**, the fifth month, named in Alfugel's honor, the Day of Release is for saying what's been eating at you. By tradition you tell anyone who has wronged or frustrated you exactly what they did, holding nothing back.
 
-There are also contests of strength and fighting tournaments. They get rough. Nobody is trying to kill anyone, but serious injury is an accepted risk, and the winners are said to have Alfugel's favor for the year.
+There are also contests of strength and fighting tournaments. They get rough. Nobody is trying to kill anyone, but serious injury is an accepted risk. The winners are held to have Alfugel's favor for the year.
 
-In some towns bonfires are lit, and people throw in things that stand for what has been making them angry. Priests keep the fires under close watch. Nobody wants a fire that gets out of hand and draws the [[Religion and Deities/Deific Figures/Primordials\|Primordials]]' anger the way such fires did in the [[History/Ages/Age of Incursion\|Age of Incursion]].
+In some towns people light bonfires and throw in things that stand for what has been making them angry. Priests keep the fires under close watch. Nobody wants a fire that gets out of hand and draws the [[Religion and Deities/Deific Figures/Primordials\|Primordials]]' anger the way such fires did in the [[History/Ages/Age of Incursion\|Age of Incursion]].
 
 ## Home Plane
 

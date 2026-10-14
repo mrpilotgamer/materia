@@ -6,7 +6,7 @@
 
 ## Overview
 
-Malbing (MÆL-bing), Beast of the Wildlands, is the god of hunger and of eating. Everything exists to be consumed, whether food, knowledge or experience, and every act of eating is holy. Everything alive takes from the world, and when it dies the world takes it back. [^1]
+Malbing (MÆL-bing), Beast of the Wildlands, is the god of hunger and of eating. Everything exists to be consumed, whether food, knowledge or experience. Every act of eating is holy. Everything alive takes from the world, and when it dies the world takes it back. [^1]
 
 Malbing belongs to [[Places/Realms/Alora/Regions/The Wildlands\|The Wildlands]] above all, where the god is the hunting animal's hunger and the slow way the earth swallows everything in the end. Fire is Malbing's too, eating wood to make heat and light the way living things eat to keep going. Farmers honor Malbing for the harvest, and fire mages for the flame. And Malbing is generous. Eating alone is empty, and seeing someone go hungry is a wrong that has to be put right.
 
@@ -31,7 +31,7 @@ A wolf snout, with teeth bared, all made of fire
 
 Malbing's followers include farmers, fire mages, and people who believe life is meant to be devoured, whether by eating, learning or living hard. The clergy teach that going out looking for new things to taste, new or old, rare or plain, is joining in the cycle of life. They don't call it greed.
 
-Malbing's temples are often feast halls where nobody goes hungry. To see someone who hasn't eaten and do nothing is a serious offense in the faith. Every meal is shared with Malbing, and the god tastes whatever the faithful eat.
+Malbing's temples are often feast halls where nobody goes hungry. To see someone who hasn't eaten and do nothing is a serious offense in the faith. Every meal is shared with Malbing. The god tastes whatever the faithful eat.
 
 Priests lead the harvest rites, bless fields and hunting grounds, and make sure a town's harvest is shared fairly. They are famous hosts, and won't let a guest leave the table hungry. They also see to the dead, believing a body should go back to be eaten by the world, by worms and roots in the ground or by fire on the pyre. Embalming a body, or keeping it walking as undead, is an insult to Malbing.
 
@@ -53,7 +53,7 @@ Malbing was worshiped before the [[History/Great Schism War\|Great Schism War]],
 
 In the [[History/Ages/Age of Regrowth\|Age of Regrowth]] Malbing's priests taught farming that let the land recover, eating what it gave while making sure it could give again. In the [[History/Ages/Age of Expansion\|Age of Expansion]] they warned that taking without giving back would end badly, and when the [[History/Ages/Age of Incursion\|Age of Incursion]] came, the towns that had listened suffered less than the ones that hadn't. The faith is still strong in farm country and across the Wildlands.
 
-The [[Species and Cultures/Cultures/Eldar\|Eldar]] of [[Places/Realms/Alora/Nations/Empire of Bornumia\|Bornumia]] give them particular reverence in their funeral rites of consumption and return, and the western cultures keep their place at harvests and funerals.
+The [[Species and Cultures/Cultures/Eldar\|Eldar]] of [[Places/Realms/Alora/Nations/Empire of Bornumia\|Bornumia]] give Malbing particular reverence in their funeral rites of consumption and return. Across the western cultures, Malbing keeps a place at harvests and funerals.
 
 ## Related Entities
 
@@ -69,7 +69,7 @@ Held on the 14th of Malbia, at the autumn harvest, the Day of Feast brings whole
 
 It starts with the Rite of Consumption. Priests light big bonfires and tell the cycle: the sun's fire was eaten by the plants, the plants were eaten by animals or harvested by farmers, and now the town eats the harvest. At sunset food is left out for the vultures, who are the feast's honored witnesses.
 
-The poor, travelers and anyone without family are invited by name, so that nobody goes hungry while others have plenty. Hoarding food on the Day of Feast is a real insult, and generosity is said to win Malbing's favor for the coming year. At the end of the night the scraps and bones are buried, giving some of the meal back to the earth.
+The poor, travelers and anyone without family are invited by name, so that nobody goes hungry while others have plenty. Hoarding food on the Day of Feast is a real insult. Generosity is believed to win Malbing's favor for the coming year. At the end of the night the scraps and bones are buried, giving some of the meal back to the earth.
 
 ## Home Plane
 

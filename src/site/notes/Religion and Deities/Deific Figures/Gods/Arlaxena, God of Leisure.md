@@ -29,9 +29,9 @@ A Hammock Hanging Between Two Trees
 
 ### Worshipers
 
-Arlaxena's followers include laborers who have learned what rest is worth, procrastinators who think they've been right all along, and anyone who has worked themselves into the ground. The clergy say doing what you were asked is enough. If they'd wanted more, they would have asked. Pass work on when you can, and guard your rest like it's holy, because to Arlaxena it is.
+Arlaxena's followers include laborers who have learned what rest is worth, procrastinators who think they've been right all along, and anyone who has worked themselves into the ground. The clergy hold that doing what you were asked is enough. If they'd wanted more, they would have asked. Pass work on when you can, and guard your rest like it's holy, because to Arlaxena it is.
 
-Why do ten things badly when you can do one thing well and rest through the other nine? Arlaxena's temples are famously the most peaceful places on [[Places/Materia\|Materia]]: quiet gardens with running water and comfortable seats, where nobody is ever in a hurry.
+Why do ten things badly when you can do one thing well and rest through the other nine? We know of no more peaceful places on [[Places/Materia\|Materia]] than Arlaxena's temples, quiet gardens with running water and comfortable seats, where nobody is ever in a hurry.
 
 Priests spend much of their time with the overworked, teaching them how to say no and how to be satisfied with enough. They also make surprisingly good trap-makers and strategists, since getting the most result for the least effort is what they've practiced all their lives.
 
@@ -51,23 +51,23 @@ Those who follow Arlaxena swear to live by these principles:
 
 ## History
 
-Arlaxena was worshiped before the [[History/Great Schism War\|Great Schism War]], and the faith has always stayed small on purpose, since preaching hard would go against everything it teaches. In the [[History/Ages/Age of Expansion\|Age of Expansion]] it grew quietly among workers who were being driven to exhaustion.
+Arlaxena's faith predates the [[History/Great Schism War\|Great Schism War]] and has always stayed small on purpose, since preaching hard would go against everything it teaches. In the [[History/Ages/Age of Expansion\|Age of Expansion]] it grew quietly among workers who were being driven to exhaustion.
 
-In the [[History/Ages/Age of Incursion\|Age of Incursion]] there was a short rush of new worshipers, as people read the [[Religion and Deities/Deific Figures/Primordials\|Primordials]]' wrath as proof that taking too much ends in ruin. Arlaxena's temples were small and built to suit the land around them, and most of them came through the disasters that brought down grander buildings.
+In the [[History/Ages/Age of Incursion\|Age of Incursion]] there was a short rush of new worshipers, as people read the [[Religion and Deities/Deific Figures/Primordials\|Primordials]]' wrath as proof that taking too much ends in ruin. Arlaxena's temples were small and built to suit the land around them. Most came through the disasters that brought down grander buildings.
 
-The faith hasn't grown or shrunk much since. Its followers would say that's exactly as it should be.
+The faith hasn't grown or shrunk much since. Its followers think that's exactly as it should be.
 
 ## Related Entities
 
 **Allies:** [[Religion and Deities/Deific Figures/Gods/Selcontri, God of Restraint\|Selcontri, God of Restraint]] also preaches doing only what is necessary, though Selcontri means everything you do and Arlaxena mostly means rest. [[Religion and Deities/Deific Figures/Gods/Malbing, God of Consumption\|Malbing, God of Consumption]] shares Arlaxena's trust in the easy way, like water running downhill and plants growing without fuss.
 
-**Rivals:** [[Religion and Deities/Deific Figures/Gods/Meregoma, God of the Ego\|Meregoma, God of the Ego]] wants everyone always improving, which Arlaxena's faithful find exhausting to even think about. [[Religion and Deities/Deific Figures/Gods/Riavexect, God of Want\|Riavexect, God of Want]] keeps people collecting forever, with never any time to rest. [[Religion and Deities/Deific Figures/Gods/Mendura, God of Courage\|Mendura, God of Courage]] tells people to take one more step when they can't go on, and Arlaxena would much rather they sat down.
+**Rivals:** [[Religion and Deities/Deific Figures/Gods/Meregoma, God of the Ego\|Meregoma, God of the Ego]] wants everyone always improving, which Arlaxena's faithful find exhausting to even think about. [[Religion and Deities/Deific Figures/Gods/Riavexect, God of Want\|Riavexect, God of Want]] keeps people collecting forever, with never any time to rest. [[Religion and Deities/Deific Figures/Gods/Mendura, God of Courage\|Mendura, God of Courage]] tells people to take one more step when they can't go on. Arlaxena would much rather they sat down.
 
 ## Holy Days and Festivals
 
 ### Day of Rest
 
-Followers take it whenever they feel they need it, but the traditional day is the 14th of Arlaxara, the last day of winter, one proper rest before the spring work begins. The Day of Rest is for putting off anything anyone asks you to do. The faithful gather somewhere comfortable, usually a garden or a riverbank, and do nothing useful at all. Napping, talking quietly, eating well and watching the clouds are all allowed. Asking someone to work on the Day of Rest is a serious insult, and Arlaxena's priests teach that saying no to such a request is a virtue.
+Followers take it whenever they feel they need it, but the traditional day is the 14th of Arlaxara, the last day of winter, one proper rest before the spring work begins. The Day of Rest is for putting off anything anyone asks you to do. The faithful gather somewhere comfortable, usually a garden or a riverbank, and do nothing useful at all. Napping, talking quietly, eating well and watching the clouds are all allowed. Asking someone to work on the Day of Rest is a serious insult. Arlaxena's priests teach that refusing is a virtue.
 
 ## Home Plane
 

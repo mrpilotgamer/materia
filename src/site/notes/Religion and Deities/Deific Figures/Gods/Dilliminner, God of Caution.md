@@ -6,9 +6,9 @@
 
 ## Overview
 
-Dilliminner (DILL-i-MIN-ner), Lord of Preparations, is the god people turn to when they have a hard choice and no idea how it will turn out. The advice is always the same: build your defenses before you plan an attack, and take whatever time you need to understand the risks. Those who follow Dilliminner shore up, plan for what could go wrong, and only then move.
+Dilliminner (DILL-i-MIN-ner), Lord of Preparations, is the god people turn to when they have a hard choice and no idea how it will turn out. The advice never changes. Build your defenses before you plan an attack, and take whatever time you need to understand the risks. Those who follow Dilliminner shore up, plan for what could go wrong, and only then move.
 
-Soldiers and adventurers both pray to Dilliminner, since both have seen what rushing in gets you. Some say the god can be felt in every shield that's forged. Others say they've felt Dilliminner in the moment their gut told them to stop, just before something went badly wrong.
+Soldiers and adventurers both pray to Dilliminner, since both have seen what rushing in gets you. The faithful hold that the god can be felt in every shield that's forged. Plenty of soldiers swear they have felt Dilliminner in the moment their gut told them to stop, just before something went badly wrong.
 
 ## Worship and Clergy
 
@@ -47,9 +47,9 @@ Those who follow Dilliminner swear to live by these principles:
 
 ## History
 
-Dilliminner was worshiped before the [[History/Great Schism War\|Great Schism War]], and stories say the god's caution kept some communities alive through it by keeping them out of the gods' fight. In the [[History/Ages/Age of Regrowth\|Age of Regrowth]] the faith grew as people noticed that towns which rebuilt slowly and carefully did better than the ones that rushed.
+Dilliminner was worshiped before the [[History/Great Schism War\|Great Schism War]]. In the stories we have gathered, the god's caution kept some communities alive through it by keeping them out of the gods' fight. In the [[History/Ages/Age of Regrowth\|Age of Regrowth]] the faith grew as people noticed that towns which rebuilt slowly and carefully did better than the ones that rushed.
 
-The [[History/Ages/Age of Expansion\|Age of Expansion]] was a lean time for the faith, when bold conquest was in fashion. When the empires overreached and ran through their land and water, the clergy's old warnings started to look like prophecy, and in the [[History/Ages/Age of Incursion\|Age of Incursion]] the towns that had kept stores and built carefully came through the disasters far better than the rest.
+The [[History/Ages/Age of Expansion\|Age of Expansion]] was a lean time for the faith, when bold conquest was in fashion. When the empires overreached and ran through their land and water, the clergy's old warnings started to look like prophecy. In the [[History/Ages/Age of Incursion\|Age of Incursion]], the towns that had kept stores and built carefully came through the disasters far better than the rest.[^1]
 
 In the cities of the [[Places/Realms/Alora/Nations/Cilomutesan Union\|Cilomutesan Union]], many of the [[Species and Cultures/Cultures/Sonta\|Sonta]] watch honor Dilliminner alongside the gods of their city.
 
@@ -57,7 +57,7 @@ In the cities of the [[Places/Realms/Alora/Nations/Cilomutesan Union\|Cilomutesa
 
 **Allies:** [[Religion and Deities/Deific Figures/Gods/Mendura, God of Courage\|Mendura, God of Courage]] would also rather dig in and hold than charge. [[Religion and Deities/Deific Figures/Gods/Selcontri, God of Restraint\|Selcontri, God of Restraint]] fits naturally, since restraint and preparation go together. [[Religion and Deities/Deific Figures/Gods/Wathoria, God of Equity\|Wathoria, God of Equity]] is an ally because getting ready for your own death is the last and most important bit of planning.
 
-**Rivals:** [[Religion and Deities/Deific Figures/Gods/Alfugel, God of Hatred\|Alfugel, God of Hatred]] is everything Dilliminner isn't: fury with no thought for what comes after. [[Religion and Deities/Deific Figures/Gods/Yearma, God of Desire\|Yearma, God of Desire]] tells people to chase what they want now, where Dilliminner says wait until you're ready.
+**Rivals:** [[Religion and Deities/Deific Figures/Gods/Alfugel, God of Hatred\|Alfugel, God of Hatred]] is everything Dilliminner isn't: fury with no thought for what comes after. [[Religion and Deities/Deific Figures/Gods/Yearma, God of Desire\|Yearma, God of Desire]] tells people to chase what they want now, where Dilliminner counsels waiting until you're ready.
 
 ## Holy Days and Festivals
 
@@ -65,7 +65,7 @@ In the cities of the [[Places/Realms/Alora/Nations/Cilomutesan Union\|Cilomutesa
 
 Held on the 1st of Dillimar, the first day of winter and of the year, when every household checks that its stores will last until spring, the Day of Due Diligence is for getting ready for whatever might go wrong. People count their supplies, look for weak spots, and fix them before they become problems.
 
-Households check their food and repair what needs repairing. Towns inspect their walls and reserves and hold drills for fire, flood and raid. Soldiers drill too and see to their gear, and priests go round helping each town work out its plans.
+Households check their food and repair what needs repairing, towns inspect their walls and reserves and hold drills for fire, flood and raid, and soldiers drill too and see to their gear, with priests going round to help each town work out its plans.
 
 Oxen are the day's animal, since an ox gets great things done by pulling slowly and steadily. Some towns hold ox-pulling contests between teams. The evening meal is made from last year's preserved food.
 
@@ -80,3 +80,6 @@ Defense, Wars of Attrition, The Past and Future
 ## Adjective
 
 Dilliminnian (dill-i-MIN-ee-an) - "The Dilliminnian commander refused to advance until supply lines were secured and fallback positions established."
+
+
+[^1]: Four faiths have told me their towns came through the Incursion best: Dilliminner's, Malbing's, Mendura's and Selcontri's. Some of them may well be right. I suspect each one counted only the towns that had listened to it.

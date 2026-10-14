@@ -2,12 +2,14 @@
 {"dg-publish":true,"permalink":"/history/ages/prehistory/","dg-note-properties":{}}
 ---
 
-Precious Little is known about the time before the [[History/Great Schism War\|Great Schism War]]. Here, we outline what little we can postulate so far
+Precious little is known about the time before the [[History/Great Schism War\|Great Schism War]]. Here, we outline what little we can postulate so far.
 
 ## Magic
 
-Magic in prehistory isn't well known. Some creatures are known to possess magic from such a time, but to this day, no mage has been able to recreate such spells and effects, in exactly the same way. Its believed the [[Religion and Deities/Deific Figures/Primordials\|Primordials]], more specifically, [[Religion and Deities/Deific Figures/Primordials/Murasakino, Purple Primordial Spirit\|The Purple Primordial]], Redefined magic in the post-[[History/Great Schism War\|Schism War]] Era for those on [[Places/Materia\|Materia]].
+Magic in Prehistory is poorly understood. Some creatures are known to possess magic from that time, yet to this day no mage has been able to recreate those spells and effects in exactly the same way. It is believed that the [[Religion and Deities/Deific Figures/Primordials\|Primordials]], more specifically [[Religion and Deities/Deific Figures/Primordials/Murasakino, Purple Primordial Spirit\|the Purple Primordial]], redefined magic for those on [[Places/Materia\|Materia]] in the era after the [[History/Great Schism War\|Schism War]].
 
 ## Civilization
 
-It is unknown if there was civilizations like ours in prehistory. Some fantastical thinkers wish to believe that Civilization in prehistory was some golden age utopia, but the most likely answer is the simplest. That it was similar to our current age, except different magic, and possibly more advanced technology, though how far ahead is a subject of debate
+Whether there were civilizations like ours in Prehistory is unknown. Some fantastical thinkers wish to believe it was a golden age utopia. The most likely answer is the simplest: that it was similar to our current age, with different magic and possibly more advanced technology, though how far ahead is a subject of debate.[^1]
+
+[^1]: I doubt a golden age ends in a war between the gods and the Primordials.

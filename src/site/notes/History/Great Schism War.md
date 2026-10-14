@@ -2,14 +2,16 @@
 {"dg-publish":true,"permalink":"/history/great-schism-war/","dg-note-properties":{}}
 ---
 
-The defining time of [[Places/Materia\|Materia]], The Great Schism War was the darkest time in history. A time during [[History/Ages/Prehistory\|Prehistory]] when the [[Religion and Deities/Deific Figures/Primordials\|Primordials]] and the [[Religion and Deities/Deific Figures/Gods\|Gods]] waged war with each other.
+The Great Schism War was the defining time of [[Places/Materia\|Materia]], and the darkest in its history. During [[History/Ages/Prehistory\|Prehistory]], the [[Religion and Deities/Deific Figures/Primordials\|Primordials]] and the [[Religion and Deities/Deific Figures/Gods\|Gods]] waged war on each other.
 
-According to the little answers we can get from communing with the gods, and information gleaned from beings from other planes of existence, the war was a conflict of interest between the two parties. Before the war, Gods existed and walked across [[Places/Materia\|Materia]]. The Primordials, while tolerating their existence for a while, eventually saw them as interfering with natural life, and thus the conflict began.
+What little we know comes from the few answers we get by communing with the gods, and from what we have gleaned from beings of other planes of existence. By those accounts, the war was a conflict of interest between the two sides. Before it, the gods existed on [[Places/Materia\|Materia]] and walked across it. The Primordials tolerated them for a while, until they came to see the gods as interfering with natural life. Thus the conflict began.
 
 ## Primordials
 
-The Primordials long let the gods walk the realms, likely due to the Primordials not seeing them as a threat to the worlds balance. However, it is still unknown to this day what tipped the scales. Some hypothesize that it may have been a reason similar to what happened to cause the [[History/Ages/Age of Incursion\|Age of Incursion]], while others think it may be some other, more dangerous reason, that still no god or being has yet spoken of.
+The Primordials long let the gods walk the realms, likely because they did not see them as a threat to the world's balance. What tipped the scales is still unknown. It may have been something like the cause of the [[History/Ages/Age of Incursion\|Age of Incursion]], as some hypothesize, or some other, more dangerous reason that no god or being has yet spoken of.
 
 ## Gods
 
-While the gods did not start the Schism War, its clear that they did not back down. Many of the gods decided that this was their home, and did not want to go down without a fight. However, one god stood out, as [[Religion and Deities/Deific Figures/Gods/Wathoria, God of Equity\|Wathoria, God of Equity]] struck a deal with the [[Religion and Deities/Deific Figures/Primordials\|Primordials]], Staking a claim on the [[Places/Planes/Transitive Planes/Expanding Refuse of Mortest\|Expanding Refuse of Mortest]], and promising to watch over the cycle of souls, ensuring that immortals and undead shall eventually go to their rightful place.
+The gods did not start the Schism War, but it is clear they did not back down. Many of them had decided this world was their home, and would not go down without a fight. One god stood out. [[Religion and Deities/Deific Figures/Gods/Wathoria, God of Equity\|Wathoria, God of Equity]] struck a deal with the [[Religion and Deities/Deific Figures/Primordials\|Primordials]], staking a claim on the [[Places/Planes/Transitive Planes/Expanding Refuse of Mortest\|Expanding Refuse of Mortest]] and promising to watch over the cycle of souls, so that immortals and undead would eventually go to their rightful place.[^1]
+
+[^1]: Every account we hold of this war comes from the gods, or from beings of other planes. I have yet to hear the Primordials' side of it.

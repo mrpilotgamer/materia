@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/history/calendar/","dg-note-properties":{}}
 ---
 
-Years on [[Places/Materia\|Materia]] are counted from the end of the [[History/Great Schism War\|Great Schism War]]. A year written as 5437 PC means the 5437th year Post-Cataclysm. Nothing before the war can be dated, and the archive files everything from that time under [[History/Ages/Prehistory\|Prehistory]].
+Years on [[Places/Materia\|Materia]] are counted from the end of the [[History/Great Schism War\|Great Schism War]], so a year written as 5437 PC means the 5437th year Post-Cataclysm. Nothing before the war can be dated. We file everything from that time under [[History/Ages/Prehistory\|Prehistory]].
 
 ## The Year
 
@@ -20,11 +20,11 @@ The week has seven days, each named for one of the [[Religion and Deities/Deific
 | Murasia | [[Religion and Deities/Deific Figures/Primordials/Murasakino, Purple Primordial Spirit\|Murasakino]] |
 | Midoria | [[Religion and Deities/Deific Figures/Primordials/Midori, Green Primordial Spirit\|Midori]] |
 
-A month is exactly four weeks, so every month begins on Kilia and ends on Midoria, and a date falls on the same day of the week every year.
+A month is exactly four weeks, so every month begins on Kilia and ends on Midoria. Any given date falls on the same day of the week every year.
 
 ## The Months
 
-Each month is named for one of the [[Religion and Deities/Deific Figures/Gods\|Gods]], and each god's holy day falls in their month.
+Each month is named for one of the [[Religion and Deities/Deific Figures/Gods\|Gods]]. A god's holy day falls in their own month.
 
 | # | Month | Named for | Season |
 |---|---|---|---|
@@ -75,7 +75,7 @@ Materia has no moon. Its night sky holds only stars.
 | 28 Riaviam | Day of Archival | [[Religion and Deities/Deific Figures/Gods/Riavexect, God of Want\|Riavexect]] |
 | 14 Coptiama | Day of Aid | [[Religion and Deities/Deific Figures/Gods/Coptimaine, God of Belief\|Coptimaine]] |
 | 28 Mendia | Day of Shoring | [[Religion and Deities/Deific Figures/Gods/Mendura, God of Courage\|Mendura]] |
-| 7 Malbia | The Day of Two Transitions; the Night of Balance | [[Religion and Deities/Deific Figures/Primordials/Murasakino, Purple Primordial Spirit\|Murasakino]]; [[Religion and Deities/Deific Figures/Primordials/Kuro, Black Primordial Spirit\|Kuro]] |
+| 7 Malbia | The Day of Two Transitions, and the Night of Balance | [[Religion and Deities/Deific Figures/Primordials/Murasakino, Purple Primordial Spirit\|Murasakino]], and [[Religion and Deities/Deific Figures/Primordials/Kuro, Black Primordial Spirit\|Kuro]] |
 | 14 Malbia | Day of Feast | [[Religion and Deities/Deific Figures/Gods/Malbing, God of Consumption\|Malbing]] |
 | 28 Millia | Day of Comparison | [[Religion and Deities/Deific Figures/Gods/Millary, God of Jealousy\|Millary]] |
 

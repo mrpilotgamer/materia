@@ -6,7 +6,7 @@
 
 ## Overview
 
-Jaune (ZHOHN), Breaker of Minds, rules over the [[Places/Planes/Outer Planes/Windswept Depths of Pandemonium\|Pandemonian]] realm known as the Maddening Fields. She embodies the idea of madness and fear, and is said to be able to cause anyone who looks at her to have their brain melt out their ears.
+Jaune (ZHOHN), Breaker of Minds, rules over the [[Places/Planes/Outer Planes/Windswept Depths of Pandemonium\|Pandemonian]] realm known as the Maddening Fields. She embodies the idea of madness and fear, and is believed to be able to cause anyone who looks at her to have their brain melt out of their ears.
 
 ## Worship and Clergy
 

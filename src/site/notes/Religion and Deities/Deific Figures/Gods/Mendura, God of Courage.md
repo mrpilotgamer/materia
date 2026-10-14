@@ -6,7 +6,7 @@
 
 ## Overview
 
-Mendura (mehn-DOO-rah), Master of the Shield, asks one thing of the faithful: don't run. Mendurians call "fight or flight" a trick question, since flight was never on the table. You stand where you are, you take the blow, and when you think you can't take another, you take one more.
+Mendura (mehn-DUR-ah), Master of the Shield, asks one thing of the faithful: don't run. Mendurians call "fight or flight" a trick question, since flight was never on the table. You stand where you are, you take the blow, and when you think you can't take another, you take one more.
 
 The god is honored most in [[Places/Realms/Alora/Regions/The Jotuun Nexus\|The Jotuun Nexus]], where they are called its Jarl, and above all in the desert interior, where giving ground can get a whole camp killed. Knights pray to Mendura, as do bodyguards and parents. Their gift is the strength to keep standing in front of whoever you're protecting.
 
@@ -47,7 +47,7 @@ Those who follow Mendura swear to live by these principles:
 
 ## History
 
-Mendura was worshiped before the [[History/Great Schism War\|Great Schism War]], and the Jotuun Nexus has held to the god ever since. During the [[History/Ages/Age of Incursion\|Age of Incursion]], Mendurian guards were known for staying at their posts when the disasters came. They kept order and got people out of the way. Towns with Mendurian guards seem to have lost fewer people than their neighbors, though the archive's records from that Age are thin.
+Mendura was worshiped before the [[History/Great Schism War\|Great Schism War]], and the Jotuun Nexus has held to the god ever since. During the [[History/Ages/Age of Incursion\|Age of Incursion]], Mendurian guards were known for staying at their posts when the disasters came. They kept order and got people out of the way. Towns with Mendurian guards seem to have lost fewer people than their neighbors, though our records from that Age are thin.
 
 Today the faith has spread well beyond the Nexus. Mendurian-trained bodyguards are in demand, and plenty of noble houses keep one.
 

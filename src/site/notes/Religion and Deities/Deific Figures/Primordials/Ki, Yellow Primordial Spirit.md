@@ -29,9 +29,9 @@ A radiant sun pattern of yellow and red, representing Ki's energy spreading outw
 
 Ki's followers are gardeners, farmers, and the [[Species and Cultures/Cultures/Dali\|Dali]]. Their holy places are open gardens and fields where the sun reaches every corner. Walling yourself off from the light you're worshipping would be absurd. Priests teach when to plant, how to rotate crops, and how to farm with the seasons.
 
-The canary is Ki's bird, as yellow as the sun, and its song greets the morning. Priests get up before dawn to watch every sunrise, the moment Ki's light comes back and drives off [[Religion and Deities/Deific Figures/Primordials/Kuro, Black Primordial Spirit\|Kuro, Black Primordial Spirit]]'s dark. They teach that you can't love daylight without having sat through the night, or value a harvest without having lived through a hungry winter. At planting and harvest they bless the fields and give thanks, since all a farmer's work comes to nothing without the light.
+The canary is Ki's bird, as yellow as the sun, its song greeting the morning. Priests get up before dawn to watch every sunrise, the moment Ki's light comes back and drives off [[Religion and Deities/Deific Figures/Primordials/Kuro, Black Primordial Spirit\|Kuro, Black Primordial Spirit]]'s dark. They teach that you can't love daylight without having sat through the night, or value a harvest without having lived through a hungry winter. At planting and harvest they bless the fields and give thanks, since all a farmer's work comes to nothing without the light.
 
-The clergy keep careful sun-calendars, recording how long the days run through the year. They warn against thinking any magic or invention could ever take the sun's place. Every morning the sun rises because Ki chooses to let it, and every warm summer day is a kindness. Take it for granted and you invite the very thing everyone fears.
+The clergy keep careful sun-calendars, recording how long the days run through the year. They warn against thinking any magic or invention could ever take the sun's place. Every morning the sun rises because Ki chooses to let it. Every warm summer day is a kindness. A city that takes it for granted invites the clouds of the old stories.
 
 ### Tenets of Faith
 
@@ -59,7 +59,7 @@ Every member rises before dawn to greet the sunrise. They keep canaries, whose s
 
 ### Standing
 
-They are the most orderly of the circles and the easiest to get along with. Of all druids, they are the likeliest to stroll into a village and the likeliest to be welcomed when they do. Wherever they pass, they teach planting times and crop care, working alongside farmers the way Ki works alongside the field, and they take care to repay a season's welcome with a season's labor.
+They are the most orderly of the circles we know, and the easiest to get along with. Of all druids, they are the likeliest to stroll into a village and the likeliest to be welcomed when they do. Wherever they pass, they teach planting times and crop care, working alongside farmers the way Ki works alongside the field. They take care to repay a season's welcome with a season's labor.
 
 ## Holy Days and Festivals
 
@@ -67,9 +67,9 @@ They are the most orderly of the circles and the easiest to get along with. Of a
 
 The summer solstice, the 21st of Maltiam, is the longest day of the year and Ki at full strength. The faithful spend the whole day outdoors in fields and gardens where they can watch the sun cross the sky from one horizon to the other. Even today the year is turning. Tomorrow will be a little shorter, autumn will come, and in time [[Religion and Deities/Deific Figures/Primordials/Shiroi, White Primordial Spirit\|Shiroi, White Primordial Spirit]]'s winter will return.
 
-Before dawn the faithful find a place to watch the first light touch the land. Priests give thanks for everything growing in the fields and gardens. People spend the day weeding, watering and tending the plants, as their share of the work. Ki gives the light and the warmth, people give the care, and between them they make a harvest.
+Before dawn the faithful find a place to watch the first light touch the land. Priests give thanks for everything growing in the fields and gardens. People spend the day weeding, watering and tending the plants, as their share of the work. Ki gives the light and the warmth. People give the care. Between them, they make a harvest.
 
-Every dish on the table is grown in the sun. [[Species and Cultures/Cultures/Dali\|Dali]] communities celebrate with particular joy. Many people plant sunflowers, which turn to follow Ki across the sky all day, and some release canaries.
+Every dish on the table is grown in the sun. [[Species and Cultures/Cultures/Dali\|Dali]] communities celebrate with particular joy. Many people plant sunflowers, which turn to follow Ki across the sky all day. Some release canaries.
 
 At sunset the faithful give thanks for the long light. Summer still has weeks to run, but the days have already started to shorten.
 

@@ -29,13 +29,13 @@ The sun, shining down on a person in need
 
 ### Worshipers
 
-Most of Coptimaine's followers are the people with the least: the poor scraping by day to day, farmers at the mercy of the weather, and former criminals trying to rebuild their lives. The clergy teach that bringing light to others starts with keeping your own chin up. Despair spreads as easily as hope does, and anyone who spreads it on purpose has to be stood up to.
+Most of Coptimaine's followers are the people with the least: the poor scraping by day to day, farmers at the mercy of the weather, and former criminals trying to rebuild their lives. The clergy teach that bringing light to others starts with keeping your own chin up. Despair spreads as easily as hope does. Anyone who spreads it on purpose has to be stood up to.
 
-Coptimaine's temples are in the poorest quarters, where they're needed most. The priests hand out food, find beds for the homeless, and talk with people who've lost their way. Every follower is said to carry a small piece of Coptimaine's light, and even a small kindness counts.
+Coptimaine's temples are in the poorest quarters, where they're needed most. The priests hand out food, find beds for the homeless, and talk with people who've lost their way. The faith holds that every follower carries a small piece of Coptimaine's light. Even a small kindness counts.
 
 Priests are known for staying cheerful through terrible things. Showing your despair to someone already suffering only makes it worse for them, so they smile through their own troubles. They do a great deal of work in prisons, telling the people there that what they did doesn't have to decide who they become. People who crush other people's hope on purpose, through cruelty or mocking the suffering, will find the clergy turn fierce.
 
-That opposition extends to the undead. Coptimainian doctrine holds that a corpse walking is despair given a body: proof offered to the living that there is nothing ahead worth carrying on toward, and that the dark is where a person ends. The clergy will not permit the argument to stand. Temples in afflicted regions train their own to hunt, and a Coptimainian sent against the undead abandons the cheerful face kept for every other occasion. Clerics who have done the work speak of it as the one duty the faith asks of them that brings no comfort to anyone, least of all themselves.
+That opposition extends to the undead. Coptimainian doctrine holds that a walking corpse is despair given a body, offered to the living as proof that nothing ahead is worth carrying on toward and that the dark is where a person ends. The clergy will not let that stand. Temples in afflicted regions train their own to hunt. Sent against the undead, a Coptimainian drops the cheerful face kept for every other occasion. Clerics who have done the work call it the one duty of the faith that brings no comfort to anyone, themselves included.
 
 ### Tenets of Faith
 
@@ -53,7 +53,7 @@ Those who follow Coptimaine swear to live by these principles:
 
 Coptimaine was worshiped before the [[History/Great Schism War\|Great Schism War]], always among common folk more than nobles or scholars. In the [[History/Ages/Age of Regrowth\|Age of Regrowth]] the faith helped a great many small communities hold on through hard years.
 
-The [[History/Ages/Age of Expansion\|Age of Expansion]] scattered many of the faithful, as the empires drove them off their land or worked them to the bone. The clergy went with them and built temples in the slums and on the frontiers. In the [[History/Ages/Age of Incursion\|Age of Incursion]] worship swelled, and the priests spent those years handing out aid and keeping broken towns from giving up. Coptimaine is still the god of ordinary people, with far more temples in poor quarters and villages than in rich neighborhoods.
+When the empires of the [[History/Ages/Age of Expansion\|Age of Expansion]] drove the faithful off their land or worked them to the bone, scattering many, the clergy went with them, building temples in the slums and on the frontiers. Worship swelled in the [[History/Ages/Age of Incursion\|Age of Incursion]]. The priests spent those years handing out aid and keeping broken towns from giving up. Coptimaine is still the god of ordinary people, with far more temples in poor quarters and villages than in rich neighborhoods.
 
 ## Related Entities
 

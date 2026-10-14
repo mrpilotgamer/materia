@@ -18,7 +18,7 @@
 
 [[Species and Cultures/Races/Mannee\|Mannee]] - Mannee are small, meek, avian-like humanoids. They are covered in feathers from head-to-toe, but beyond that look similar to humans. They are known for being very skilled magic casters. They are also Unisex, with the ability to change their appearance at will, to most of the humanoid races, with but a thought.
 
-[[Species and Cultures/Races/Trox\|Trox]] - Trox are powerfully built insect-like humanoids. Originating in subterranean caverns, they walk on two strong legs, have two “arms” used for wielding weapons and performing heavy labor, and four smaller arms extending from their midsection, which are mainly vestigial, save small simple tasks, such as holding small objects.
+[[Species and Cultures/Races/Trox\|Trox]] - Trox are powerfully built insect-like humanoids. Originating in subterranean caverns, they walk on two strong legs, have two "arms" used for wielding weapons and performing heavy labor, and four smaller arms extending from their midsection, which are mainly vestigial, save small simple tasks, such as holding small objects.
 
 [[Species and Cultures/Races/Vullukk\|Vullukk]] - Curious, and climbers by nature, the Vullukk are a very intelligent people, along side their nimble characteristics. Many vullukk naturally pick up the long tradition of collecting tidbits of trivia from wherever they can, learning about the world one factoid at a time.
 

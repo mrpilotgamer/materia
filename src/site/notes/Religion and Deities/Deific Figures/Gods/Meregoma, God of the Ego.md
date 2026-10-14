@@ -51,7 +51,7 @@ Those who follow Meregoma swear to live by these principles:
 
 ## History
 
-Meregoma was worshiped before the [[History/Great Schism War\|Great Schism War]], and the faith has been accused of breeding pride for about as long. It grew quickly in the [[History/Ages/Age of Regrowth\|Age of Regrowth]], when whole peoples had to rebuild their nerve along with their homes. In the [[History/Ages/Age of Expansion\|Age of Expansion]] kings and generals took it up, and the charge of pride got louder.
+Meregoma was worshiped before the [[History/Great Schism War\|Great Schism War]]. For as long as we can trace the faith, it has been accused of breeding pride. It grew quickly in the [[History/Ages/Age of Regrowth\|Age of Regrowth]], when whole peoples had to rebuild their nerve along with their homes. When kings and generals took it up in the [[History/Ages/Age of Expansion\|Age of Expansion]], the charge of pride got louder.
 
 The [[Species and Cultures/Cultures/Sonta\|Sonta]] honor Meregoma as the patron of the mask, of the face beneath it, and of the honest face shown when it counts.
 
@@ -67,9 +67,9 @@ The [[Species and Cultures/Cultures/Sonta\|Sonta]] honor Meregoma as the patron 
 
 Held on the 22nd of Mergar, the day after the longest night, when the sun begins to return, the Day of the Self is for looking back at your mistakes and deciding how to do better. Shame is not allowed. Priests are strict about that.
 
-The faithful write their mistakes down, and next to each one they write what they will do differently. Meregoman priests walk people through it, and they are good at stopping someone who has slid from honest criticism into hating themselves.
+The faithful write their mistakes down, and next to each one they write what they will do differently. Meregoman priests walk people through it. They are good at stopping someone who has slid from honest criticism into hating themselves.
 
-Since no butterfly lives through the winter, the faithful make their own. Each person folds a butterfly from paper and writes on its wings the one change they mean to make in the coming year. At sunset they climb to a high place and let the wind take them. Afterward people share their plans with each other. Nobody gains by someone else's failure on this day, and the gathering is meant to be encouraging.
+Since no butterfly lives through the winter, the faithful make their own. Each person folds a butterfly from paper and writes on its wings the one change they mean to make in the coming year. At sunset they climb to a high place and let the wind take them. Afterward people share their plans with each other. The gathering is meant to be encouraging, since nobody gains by someone else's failure on this day.
 
 ## Home Plane
 

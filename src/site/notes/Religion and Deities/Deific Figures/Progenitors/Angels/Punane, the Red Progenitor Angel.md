@@ -6,7 +6,7 @@
 
 ## Overview
 
-Punane (POO-nah-neh), The Eternal Martyr, resides over a section of [[Places/Planes/Outer Planes/Olympian Glades of Arborea\|Arborea]] known as the Fields of Glorious Sacrifice. Punane teaches that passion means burning yourself up for other people's causes. To him, staying alive while someone needs a champion is selfish, and the finest death is a glorious one fighting for a freedom that was never yours.
+Punane (POO-nah-neh), The Eternal Martyr, resides over a section of [[Places/Planes/Outer Planes/Olympian Glades of Arborea\|Arborea]] known as the Fields of Glorious Sacrifice. Punane teaches that passion means burning yourself up for other people's causes. To him, staying alive while someone needs a champion is selfish. The finest death, he teaches, is a glorious one, fought for a freedom that was never yours.
 
 ## Worship and Clergy
 
